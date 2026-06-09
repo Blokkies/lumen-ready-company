@@ -1,4 +1,4 @@
-# Lumen Ready — Paperclip company package
+# Summerrain — Paperclip company package
 
 A portable [Agent Companies](https://agentcompanies.io/specification) package for Paperclip.
 It defines a DTC headlamp brand positioned as **"rugged, rechargeable, reliable headlamps you can
@@ -51,5 +51,5 @@ with the AGENT.md bodies as their prompts → 2 projects → 6 tasks).
   project) **env** so they run on your Claude subscription. (Server/Coolify env vars are NOT passed
   to agent processes — it must be in the agent/project env.)
 - Set **per-agent monthly budgets** so usage can't run away.
-- Brand name is intentionally a working title ("Lumen Ready") — the CMO's first task generates
+- Brand name is set to "Summerrain" — the CMO's first task can still validate it and generate
   options for you to choose.

@@ -8,7 +8,7 @@ owner: cmo
 
 # Go-to-Market & Marketing Strategy
 
-Produce a decision-ready marketing strategy for Lumen Ready: positioning + brand name options,
+Produce a decision-ready marketing strategy for Summerrain: positioning + brand name options,
 ICP for both segments, channel strategy, funnel/conversion, a phased launch plan, and a budget.
 SEO/growth reuses the knowledgebase as an acquisition engine.
 

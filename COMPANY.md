@@ -1,8 +1,8 @@
 ---
 schema: agentcompanies/v1
 kind: company
-slug: lumen-ready
-name: Lumen Ready
+slug: summerrain
+name: Summerrain
 description: DTC headlamp brand for outdoor-and-emergency-ready households. Builds trust through buyer-education content and converts it into brand sales.
 version: 0.1.0
 license: MIT
@@ -30,7 +30,7 @@ metadata:
     - Tactical / EDC / preparedness
 ---
 
-# Lumen Ready
+# Summerrain
 
 **Mission:** Become the go-to direct-to-consumer headlamp brand for outdoor-and-emergency-ready
 households — earning trust with genuinely useful buyer education, then converting that trust into
